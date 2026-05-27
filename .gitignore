@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+npm-shrinkwrap.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.sublime-project
+.sublime-workspace
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+Thumbs.db
+.AppleDouble
+.LSOverride
+*.sublime-workspace
+
+# Test coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Build/dist directories
+dist/
+build/
+out/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+mongo_data/
+
+# Cache
+.cache/
+.eslintcache
+
+# Misc
+.vscode-test
+dist
+dev_dist
