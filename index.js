@@ -24,9 +24,6 @@ app.get('/api/notes/:id', (request, response) => {
 })
 
 
-
-
-
 app.post("/api/notes", (request, response) => {
     const body = request.body;
 
